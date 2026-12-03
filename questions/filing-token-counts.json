@@ -1,0 +1,375 @@
+{
+  "0000012927-25-000015": {
+    "claude-sonnet-5": {
+      "CIK0000012927.json": 3098295,
+      "oim-facts.csv": 1548799,
+      "oim.json": 1643060,
+      "rung1.filing.pdf": 468137,
+      "rung2.text.txt": 171905,
+      "rung3.ixbrl.htm": 739140,
+      "rung5b.oim-notext-facts.csv": 420429,
+      "rung5b.oim-notext.json": 389642,
+      "rung5c.tavi.json": 2581998,
+      "rung5d.tavi-notext.json": 1136528
+    }
+  },
+  "0000066740-25-000006": {
+    "claude-sonnet-5": {
+      "CIK0000066740.json": 3136057,
+      "oim-facts.csv": 2205343,
+      "oim.json": 2458050,
+      "rung1.filing.pdf": 513102,
+      "rung2.text.txt": 215180,
+      "rung3.ixbrl.htm": 975824,
+      "rung5b.oim-notext-facts.csv": 447692,
+      "rung5b.oim-notext.json": 512724,
+      "rung5c.tavi.json": 3372823,
+      "rung5d.tavi-notext.json": 1243686
+    }
+  },
+  "0000091419-24-000054": {
+    "claude-sonnet-5": {
+      "CIK0000091419.json": 2120084,
+      "oim-facts.csv": 1254944,
+      "oim.json": 1414200,
+      "rung1.filing.pdf": 403376,
+      "rung2.text.txt": 164158,
+      "rung3.ixbrl.htm": 604495,
+      "rung5b.oim-notext-facts.csv": 276648,
+      "rung5b.oim-notext.json": 318940,
+      "rung5c.tavi.json": 2129728,
+      "rung5d.tavi-notext.json": 896965
+    }
+  },
+  "0000899051-25-000015": {
+    "claude-sonnet-5": {
+      "CIK0000899051.json": 3491491,
+      "rung1.filing.pdf": 692327,
+      "rung2.text.txt": 292025,
+      "rung3.ixbrl.htm": 1568297,
+      "rung5b.oim-notext-facts.csv": 891749,
+      "rung5b.oim-notext.json": 883117,
+      "rung5d.tavi-notext.json": 2051884
+    }
+  },
+  "0000950170-24-075605": {
+    "claude-sonnet-5": {
+      "CIK0001341439.json": 2344705,
+      "oim-facts.csv": 1911777,
+      "oim.json": 2111880,
+      "rung1.filing.pdf": 418443,
+      "rung2.text.txt": 161852,
+      "rung3.ixbrl.htm": 792721,
+      "rung5b.oim-notext-facts.csv": 294381,
+      "rung5b.oim-notext.json": 335435,
+      "rung5c.tavi.json": 2658066,
+      "rung5d.tavi-notext.json": 769854
+    }
+  },
+  "0000950170-24-087843": {
+    "claude-sonnet-5": {
+      "CIK0000789019.json": 2924565,
+      "oim-facts.csv": 3477966,
+      "oim.json": 3787155,
+      "rung1.filing.pdf": 398239,
+      "rung2.text.txt": 146474,
+      "rung3.ixbrl.htm": 852465,
+      "rung5b.oim-notext-facts.csv": 277427,
+      "rung5b.oim-notext.json": 302506,
+      "rung5d.tavi-notext.json": 719842
+    }
+  },
+  "0000950170-25-067220": {
+    "claude-sonnet-5": {
+      "CIK0001973266.json": 529554,
+      "oim-facts.csv": 839484,
+      "oim.json": 913857,
+      "rung1.filing.pdf": 201108,
+      "rung2.text.txt": 73762,
+      "rung3.ixbrl.htm": 363560,
+      "rung5b.oim-notext-facts.csv": 115767,
+      "rung5b.oim-notext.json": 131501,
+      "rung5c.tavi.json": 1361368,
+      "rung5d.tavi-notext.json": 485340,
+      "rung7c.holon.jsonld": 2370743
+    }
+  },
+  "0001065280-25-000044": {
+    "claude-sonnet-5": {
+      "CIK0001065280.json": 2157845,
+      "oim-facts.csv": 810506,
+      "oim.json": 917628,
+      "rung1.filing.pdf": 266032,
+      "rung2.text.txt": 100054,
+      "rung3.ixbrl.htm": 390628,
+      "rung5b.oim-notext-facts.csv": 154061,
+      "rung5b.oim-notext.json": 186734,
+      "rung5c.tavi.json": 1388309,
+      "rung5d.tavi-notext.json": 560572,
+      "rung7c.holon.jsonld": 2239713
+    }
+  },
+  "0001108524-25-000006": {
+    "claude-sonnet-5": {
+      "CIK0001108524.json": 2835619,
+      "oim-facts.csv": 822961,
+      "oim.json": 923524,
+      "rung1.filing.pdf": 372247,
+      "rung2.text.txt": 153437,
+      "rung3.ixbrl.htm": 476900,
+      "rung5b.oim-notext-facts.csv": 173965,
+      "rung5b.oim-notext.json": 192200,
+      "rung5c.tavi.json": 1463639,
+      "rung5d.tavi-notext.json": 629920,
+      "rung7c.holon.jsonld": 2482255
+    }
+  },
+  "0001163302-25-000018": {
+    "claude-sonnet-5": {
+      "CIK0001163302.json": 2462100,
+      "oim-facts.csv": 1870008,
+      "oim.json": 2065566,
+      "rung1.filing.pdf": 570482,
+      "rung2.text.txt": 222303,
+      "rung3.ixbrl.htm": 1015106,
+      "rung5b.oim-notext-facts.csv": 450176,
+      "rung5b.oim-notext.json": 477926,
+      "rung5c.tavi.json": 2951180,
+      "rung5d.tavi-notext.json": 1188213
+    }
+  },
+  "0001321655-25-000022": {
+    "claude-sonnet-5": {
+      "CIK0001321655.json": 738148,
+      "oim-facts.csv": 642944,
+      "oim.json": 719755,
+      "rung1.filing.pdf": 414094,
+      "rung2.text.txt": 201623,
+      "rung3.ixbrl.htm": 452550,
+      "rung5b.oim-notext-facts.csv": 137537,
+      "rung5b.oim-notext.json": 158546,
+      "rung5c.tavi.json": 1200937,
+      "rung5d.tavi-notext.json": 542198,
+      "rung7c.holon.jsonld": 2074030
+    }
+  },
+  "0001327811-25-000056": {
+    "claude-sonnet-5": {
+      "CIK0001327811.json": 2008073,
+      "oim-facts.csv": 820976,
+      "oim.json": 924943,
+      "rung1.filing.pdf": 289886,
+      "rung2.text.txt": 134206,
+      "rung3.ixbrl.htm": 428491,
+      "rung5b.oim-notext-facts.csv": 181301,
+      "rung5b.oim-notext.json": 205681,
+      "rung5c.tavi.json": 1497278,
+      "rung5d.tavi-notext.json": 665001,
+      "rung7c.holon.jsonld": 2642619
+    }
+  },
+  "0001404912-25-000022": {
+    "claude-sonnet-5": {
+      "CIK0001404912.json": 1839864,
+      "rung1.filing.pdf": 585320,
+      "rung2.text.txt": 235508,
+      "rung3.ixbrl.htm": 1778059,
+      "rung5b.oim-notext-facts.csv": 976076,
+      "rung5b.oim-notext.json": 1101237,
+      "rung5d.tavi-notext.json": 2080223
+    }
+  },
+  "0001408198-25-000053": {
+    "claude-sonnet-5": {
+      "CIK0001408198.json": 2476514,
+      "oim-facts.csv": 867365,
+      "oim.json": 974484,
+      "rung1.filing.pdf": 437835,
+      "rung2.text.txt": 156332,
+      "rung3.ixbrl.htm": 481075,
+      "rung5b.oim-notext-facts.csv": 166955,
+      "rung5b.oim-notext.json": 196743,
+      "rung5c.tavi.json": 1498753,
+      "rung5d.tavi-notext.json": 613646,
+      "rung7c.holon.jsonld": 2455512
+    }
+  },
+  "0001437107-25-000031": {
+    "claude-sonnet-5": {
+      "CIK0001437107.json": 2927426,
+      "oim-facts.csv": 1793002,
+      "oim.json": 1946571,
+      "rung1.filing.pdf": 419065,
+      "rung2.text.txt": 206813,
+      "rung3.ixbrl.htm": 827025,
+      "rung5b.oim-notext-facts.csv": 371456,
+      "rung5b.oim-notext.json": 377218,
+      "rung5c.tavi.json": 2926622,
+      "rung5d.tavi-notext.json": 1160436
+    }
+  },
+  "0001477333-25-000043": {
+    "claude-sonnet-5": {
+      "CIK0001477333.json": 996109,
+      "oim-facts.csv": 737268,
+      "oim.json": 815796,
+      "rung1.filing.pdf": 587978,
+      "rung2.text.txt": 204623,
+      "rung3.ixbrl.htm": 513897,
+      "rung5b.oim-notext-facts.csv": 191210,
+      "rung5b.oim-notext.json": 205437,
+      "rung5c.tavi.json": 1383597,
+      "rung5d.tavi-notext.json": 656913,
+      "rung7c.holon.jsonld": 2529413
+    }
+  },
+  "0001498710-25-000008": {
+    "claude-sonnet-5": {
+      "CIK0001498710.json": 1834995,
+      "oim-facts.csv": 672112,
+      "oim.json": 751169,
+      "rung1.filing.pdf": 551729,
+      "rung2.text.txt": 251931,
+      "rung3.ixbrl.htm": 561097,
+      "rung5b.oim-notext-facts.csv": 177317,
+      "rung5b.oim-notext.json": 193827,
+      "rung5c.tavi.json": 1396576,
+      "rung5d.tavi-notext.json": 705992,
+      "rung7c.holon.jsonld": 2738713
+    }
+  },
+  "0001543151-24-000012": {
+    "claude-sonnet-5": {
+      "CIK0001543151.json": 1262731,
+      "oim-facts.csv": 1235976,
+      "oim.json": 1351924,
+      "rung1.filing.pdf": 632652,
+      "rung2.text.txt": 255715,
+      "rung3.ixbrl.htm": 699472,
+      "rung5b.oim-notext-facts.csv": 265223,
+      "rung5b.oim-notext.json": 280297,
+      "rung5c.tavi.json": 2084841,
+      "rung5d.tavi-notext.json": 865362,
+      "rung7c.holon.jsonld": 3476080
+    }
+  },
+  "0001543151-25-000008": {
+    "claude-sonnet-5": {
+      "CIK0001543151.json": 1262731,
+      "oim-facts.csv": 1196186,
+      "oim.json": 1303545,
+      "rung1.filing.pdf": 588362,
+      "rung2.text.txt": 239774,
+      "rung3.ixbrl.htm": 651629,
+      "rung5b.oim-notext-facts.csv": 248366,
+      "rung5b.oim-notext.json": 258432,
+      "rung5c.tavi.json": 2033824,
+      "rung5d.tavi-notext.json": 839251,
+      "rung7c.holon.jsonld": 3437901
+    }
+  },
+  "0001559720-25-000010": {
+    "claude-sonnet-5": {
+      "CIK0001559720.json": 749044,
+      "oim-facts.csv": 738380,
+      "oim.json": 828260,
+      "rung1.filing.pdf": 406042,
+      "rung2.text.txt": 162287,
+      "rung3.ixbrl.htm": 449111,
+      "rung5b.oim-notext-facts.csv": 158689,
+      "rung5b.oim-notext.json": 185255,
+      "rung5c.tavi.json": 1354729,
+      "rung5d.tavi-notext.json": 603667,
+      "rung7c.holon.jsonld": 2324743
+    }
+  },
+  "0001564408-25-000019": {
+    "claude-sonnet-5": {
+      "CIK0001564408.json": 1056633,
+      "oim-facts.csv": 718705,
+      "oim.json": 804199,
+      "rung1.filing.pdf": 606598,
+      "rung2.text.txt": 232701,
+      "rung3.ixbrl.htm": 557398,
+      "rung5b.oim-notext-facts.csv": 171612,
+      "rung5b.oim-notext.json": 193286,
+      "rung5c.tavi.json": 1339484,
+      "rung5d.tavi-notext.json": 618752,
+      "rung7c.holon.jsonld": 2391404
+    }
+  },
+  "0001591698-24-000151": {
+    "claude-sonnet-5": {
+      "CIK0001591698.json": 1452383,
+      "oim-facts.csv": 575413,
+      "oim.json": 652012,
+      "rung1.filing.pdf": 314362,
+      "rung2.text.txt": 113612,
+      "rung3.ixbrl.htm": 338324,
+      "rung5b.oim-notext-facts.csv": 119966,
+      "rung5b.oim-notext.json": 144891,
+      "rung5c.tavi.json": 1121807,
+      "rung5d.tavi-notext.json": 519582,
+      "rung7c.holon.jsonld": 1945281
+    }
+  },
+  "0001617640-25-000016": {
+    "claude-sonnet-5": {
+      "CIK0001617640.json": 1412140,
+      "oim-facts.csv": 696568,
+      "oim.json": 779097,
+      "rung1.filing.pdf": 377300,
+      "rung2.text.txt": 175138,
+      "rung3.ixbrl.htm": 430356,
+      "rung5b.oim-notext-facts.csv": 156235,
+      "rung5b.oim-notext.json": 177808,
+      "rung5c.tavi.json": 1327453,
+      "rung5d.tavi-notext.json": 613803,
+      "rung7c.holon.jsonld": 2418674
+    }
+  },
+  "0001794669-25-000011": {
+    "claude-sonnet-5": {
+      "CIK0001794669.json": 962951,
+      "oim-facts.csv": 878626,
+      "oim.json": 977258,
+      "rung1.filing.pdf": 507417,
+      "rung2.text.txt": 200650,
+      "rung3.ixbrl.htm": 549186,
+      "rung5b.oim-notext-facts.csv": 213172,
+      "rung5b.oim-notext.json": 234598,
+      "rung5c.tavi.json": 1586029,
+      "rung5d.tavi-notext.json": 717046,
+      "rung7c.holon.jsonld": 2832384
+    }
+  },
+  "0001831631-24-000285": {
+    "claude-sonnet-5": {
+      "CIK0001831631.json": 651589,
+      "oim-facts.csv": 1008270,
+      "oim.json": 1131926,
+      "rung1.filing.pdf": 217870,
+      "rung2.text.txt": 79996,
+      "rung3.ixbrl.htm": 472472,
+      "rung5b.oim-notext-facts.csv": 202347,
+      "rung5b.oim-notext.json": 233774,
+      "rung5c.tavi.json": 1622910,
+      "rung5d.tavi-notext.json": 621711,
+      "rung7c.holon.jsonld": 2686003
+    }
+  },
+  "0001866581-25-000048": {
+    "claude-sonnet-5": {
+      "CIK0001866581.json": 662516,
+      "oim-facts.csv": 796301,
+      "oim.json": 890861,
+      "rung2.text.txt": 171728,
+      "rung3.ixbrl.htm": 519044,
+      "rung5b.oim-notext-facts.csv": 149531,
+      "rung5b.oim-notext.json": 171581,
+      "rung5c.tavi.json": 1418034,
+      "rung5d.tavi-notext.json": 587866,
+      "rung7c.holon.jsonld": 2446035
+    }
+  }
+}

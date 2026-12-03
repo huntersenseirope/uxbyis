@@ -1,0 +1,40 @@
+version: 2
+
+updates:
+  # Python — uv dependencies; the lockfile is committed so that a pre-registered
+  # protocol pins the exact harness it ran with. Bumps arrive as PRs and are taken
+  # between runs, never mid-protocol.
+  - package-ecosystem: 'uv'
+    directory: '/'
+    schedule:
+      interval: 'monthly'
+    # Version updates wait a week after a release, so a compromised publish is
+    # usually caught upstream before it reaches a PR. Security updates skip it.
+    cooldown:
+      default-days: 7
+    labels:
+      - 'dependencies'
+    ignore:
+      # The engine under rung 7b is a locked instrument (PROTOCOL §11), and it
+      # moves as RoboSystems' does: only with a deliberate engine upgrade, never as
+      # a routine bump. 0.22.x reads some doubles as 0.0 on filtered scans across a
+      # segment boundary (LadybugDB #1540); take the release that fixes it on
+      # purpose, re-run bin/check_lbug_doubles.py and record it in the lock table.
+      - dependency-name: 'ladybug'
+
+  # GitHub Actions — pinned action versions
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'monthly'
+    cooldown:
+      default-days: 7
+    labels:
+      - 'dependencies'
+    groups:
+      github-actions:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
